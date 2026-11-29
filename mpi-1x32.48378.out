@@ -1,0 +1,1094 @@
+Início: Sun Nov 29 18:10:59 -03 2026
+Job:    48378
+Nós:    atlantica03
+== Repetição 1
+Paralelo: N=5000, processos=32, host=atlantica03
+Rank 1: host=atlantica03, Tempo de distribuição=1.897 s, Tempo de cálculo=38.479 s
+Rank 2: host=atlantica03, Tempo de distribuição=2.261 s, Tempo de cálculo=43.842 s
+Rank 3: host=atlantica03, Tempo de distribuição=2.707 s, Tempo de cálculo=43.405 s
+Rank 4: host=atlantica03, Tempo de distribuição=3.336 s, Tempo de cálculo=25.878 s
+Rank 5: host=atlantica03, Tempo de distribuição=4.235 s, Tempo de cálculo=46.338 s
+Rank 6: host=atlantica03, Tempo de distribuição=4.738 s, Tempo de cálculo=50.451 s
+Rank 7: host=atlantica03, Tempo de distribuição=5.374 s, Tempo de cálculo=59.262 s
+Rank 8: host=atlantica03, Tempo de distribuição=6.014 s, Tempo de cálculo=34.671 s
+Rank 9: host=atlantica03, Tempo de distribuição=6.653 s, Tempo de cálculo=64.612 s
+Rank 10: host=atlantica03, Tempo de distribuição=7.309 s, Tempo de cálculo=37.142 s
+Rank 11: host=atlantica03, Tempo de distribuição=7.980 s, Tempo de cálculo=61.363 s
+Rank 12: host=atlantica03, Tempo de distribuição=9.199 s, Tempo de cálculo=71.792 s
+Rank 13: host=atlantica03, Tempo de distribuição=10.041 s, Tempo de cálculo=38.681 s
+Rank 14: host=atlantica03, Tempo de distribuição=10.655 s, Tempo de cálculo=69.034 s
+Rank 15: host=atlantica03, Tempo de distribuição=11.479 s, Tempo de cálculo=39.702 s
+Rank 16: host=atlantica03, Tempo de distribuição=12.579 s, Tempo de cálculo=68.478 s
+Rank 17: host=atlantica03, Tempo de distribuição=13.482 s, Tempo de cálculo=69.743 s
+Rank 18: host=atlantica03, Tempo de distribuição=14.320 s, Tempo de cálculo=39.719 s
+Rank 19: host=atlantica03, Tempo de distribuição=14.820 s, Tempo de cálculo=67.219 s
+Rank 20: host=atlantica03, Tempo de distribuição=16.066 s, Tempo de cálculo=65.299 s
+Rank 21: host=atlantica03, Tempo de distribuição=17.132 s, Tempo de cálculo=39.442 s
+Rank 22: host=atlantica03, Tempo de distribuição=18.531 s, Tempo de cálculo=36.812 s
+Rank 23: host=atlantica03, Tempo de distribuição=19.658 s, Tempo de cálculo=40.587 s
+Rank 24: host=atlantica03, Tempo de distribuição=21.598 s, Tempo de cálculo=62.827 s
+Rank 25: host=atlantica03, Tempo de distribuição=23.196 s, Tempo de cálculo=56.786 s
+Rank 26: host=atlantica03, Tempo de distribuição=24.911 s, Tempo de cálculo=61.895 s
+Rank 27: host=atlantica03, Tempo de distribuição=26.614 s, Tempo de cálculo=60.076 s
+Rank 28: host=atlantica03, Tempo de distribuição=28.150 s, Tempo de cálculo=51.362 s
+Rank 29: host=atlantica03, Tempo de distribuição=30.130 s, Tempo de cálculo=57.705 s
+Rank 30: host=atlantica03, Tempo de distribuição=33.080 s, Tempo de cálculo=54.388 s
+Rank 31: host=atlantica03, Tempo de distribuição=34.620 s, Tempo de cálculo=53.180 s
+Tempo de geração:       1.502 s
+Tempo de distribuição:  33.130 s
+Tempo de cálculo:       27.656 s
+Tempo de coleta:        25.557 s
+Tempo total:            87.868 s
+Tempo de cálculo rank 0: 27.656 s
+Tempo de cálculo rank 1: 38.479 s
+Tempo de cálculo rank 2: 43.842 s
+Tempo de cálculo rank 3: 43.405 s
+Tempo de cálculo rank 4: 25.878 s
+Tempo de cálculo rank 5: 46.338 s
+Tempo de cálculo rank 6: 50.451 s
+Tempo de cálculo rank 7: 59.262 s
+Tempo de cálculo rank 8: 34.671 s
+Tempo de cálculo rank 9: 64.612 s
+Tempo de cálculo rank 10: 37.142 s
+Tempo de cálculo rank 11: 61.363 s
+Tempo de cálculo rank 12: 71.792 s
+Tempo de cálculo rank 13: 38.681 s
+Tempo de cálculo rank 14: 69.034 s
+Tempo de cálculo rank 15: 39.702 s
+Tempo de cálculo rank 16: 68.478 s
+Tempo de cálculo rank 17: 69.743 s
+Tempo de cálculo rank 18: 39.719 s
+Tempo de cálculo rank 19: 67.219 s
+Tempo de cálculo rank 20: 65.299 s
+Tempo de cálculo rank 21: 39.442 s
+Tempo de cálculo rank 22: 36.812 s
+Tempo de cálculo rank 23: 40.587 s
+Tempo de cálculo rank 24: 62.827 s
+Tempo de cálculo rank 25: 56.786 s
+Tempo de cálculo rank 26: 61.895 s
+Tempo de cálculo rank 27: 60.076 s
+Tempo de cálculo rank 28: 51.362 s
+Tempo de cálculo rank 29: 57.705 s
+Tempo de cálculo rank 30: 54.388 s
+Tempo de cálculo rank 31: 53.180 s
+Rank mais lento no cálculo: 12 (71.792 s)
+Tempo de distribuição rank 0: 33.130 s
+Tempo de distribuição rank 1: 1.897 s
+Tempo de distribuição rank 2: 2.261 s
+Tempo de distribuição rank 3: 2.707 s
+Tempo de distribuição rank 4: 3.336 s
+Tempo de distribuição rank 5: 4.235 s
+Tempo de distribuição rank 6: 4.738 s
+Tempo de distribuição rank 7: 5.374 s
+Tempo de distribuição rank 8: 6.014 s
+Tempo de distribuição rank 9: 6.653 s
+Tempo de distribuição rank 10: 7.309 s
+Tempo de distribuição rank 11: 7.980 s
+Tempo de distribuição rank 12: 9.199 s
+Tempo de distribuição rank 13: 10.041 s
+Tempo de distribuição rank 14: 10.655 s
+Tempo de distribuição rank 15: 11.479 s
+Tempo de distribuição rank 16: 12.579 s
+Tempo de distribuição rank 17: 13.482 s
+Tempo de distribuição rank 18: 14.320 s
+Tempo de distribuição rank 19: 14.820 s
+Tempo de distribuição rank 20: 16.066 s
+Tempo de distribuição rank 21: 17.132 s
+Tempo de distribuição rank 22: 18.531 s
+Tempo de distribuição rank 23: 19.658 s
+Tempo de distribuição rank 24: 21.598 s
+Tempo de distribuição rank 25: 23.196 s
+Tempo de distribuição rank 26: 24.911 s
+Tempo de distribuição rank 27: 26.614 s
+Tempo de distribuição rank 28: 28.150 s
+Tempo de distribuição rank 29: 30.130 s
+Tempo de distribuição rank 30: 33.080 s
+Tempo de distribuição rank 31: 34.620 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 2
+Paralelo: N=5000, processos=32, host=atlantica03
+Rank 1: host=atlantica03, Tempo de distribuição=1.401 s, Tempo de cálculo=23.208 s
+Rank 2: host=atlantica03, Tempo de distribuição=1.679 s, Tempo de cálculo=26.608 s
+Rank 3: host=atlantica03, Tempo de distribuição=2.128 s, Tempo de cálculo=48.267 s
+Rank 4: host=atlantica03, Tempo de distribuição=2.560 s, Tempo de cálculo=48.724 s
+Rank 5: host=atlantica03, Tempo de distribuição=3.000 s, Tempo de cálculo=32.846 s
+Rank 6: host=atlantica03, Tempo de distribuição=3.529 s, Tempo de cálculo=55.620 s
+Rank 7: host=atlantica03, Tempo de distribuição=4.079 s, Tempo de cálculo=35.898 s
+Rank 8: host=atlantica03, Tempo de distribuição=4.368 s, Tempo de cálculo=51.449 s
+Rank 9: host=atlantica03, Tempo de distribuição=5.080 s, Tempo de cálculo=62.848 s
+Rank 10: host=atlantica03, Tempo de distribuição=5.729 s, Tempo de cálculo=63.785 s
+Rank 11: host=atlantica03, Tempo de distribuição=6.559 s, Tempo de cálculo=71.763 s
+Rank 12: host=atlantica03, Tempo de distribuição=7.686 s, Tempo de cálculo=69.088 s
+Rank 13: host=atlantica03, Tempo de distribuição=8.480 s, Tempo de cálculo=45.611 s
+Rank 14: host=atlantica03, Tempo de distribuição=9.462 s, Tempo de cálculo=71.572 s
+Rank 15: host=atlantica03, Tempo de distribuição=10.336 s, Tempo de cálculo=40.054 s
+Rank 16: host=atlantica03, Tempo de distribuição=11.629 s, Tempo de cálculo=39.295 s
+Rank 17: host=atlantica03, Tempo de distribuição=12.688 s, Tempo de cálculo=38.051 s
+Rank 18: host=atlantica03, Tempo de distribuição=13.857 s, Tempo de cálculo=67.323 s
+Rank 19: host=atlantica03, Tempo de distribuição=14.573 s, Tempo de cálculo=47.857 s
+Rank 20: host=atlantica03, Tempo de distribuição=15.984 s, Tempo de cálculo=68.968 s
+Rank 21: host=atlantica03, Tempo de distribuição=17.399 s, Tempo de cálculo=69.058 s
+Rank 22: host=atlantica03, Tempo de distribuição=18.641 s, Tempo de cálculo=68.194 s
+Rank 23: host=atlantica03, Tempo de distribuição=19.780 s, Tempo de cálculo=38.861 s
+Rank 24: host=atlantica03, Tempo de distribuição=20.814 s, Tempo de cálculo=37.078 s
+Rank 25: host=atlantica03, Tempo de distribuição=22.480 s, Tempo de cálculo=65.739 s
+Rank 26: host=atlantica03, Tempo de distribuição=24.691 s, Tempo de cálculo=52.387 s
+Rank 27: host=atlantica03, Tempo de distribuição=27.172 s, Tempo de cálculo=58.120 s
+Rank 28: host=atlantica03, Tempo de distribuição=28.691 s, Tempo de cálculo=59.350 s
+Rank 29: host=atlantica03, Tempo de distribuição=30.390 s, Tempo de cálculo=57.354 s
+Rank 30: host=atlantica03, Tempo de distribuição=32.660 s, Tempo de cálculo=51.810 s
+Rank 31: host=atlantica03, Tempo de distribuição=35.125 s, Tempo de cálculo=53.499 s
+Tempo de geração:       1.067 s
+Tempo de distribuição:  34.044 s
+Tempo de cálculo:       30.813 s
+Tempo de coleta:        22.682 s
+Tempo total:            88.636 s
+Tempo de cálculo rank 0: 30.813 s
+Tempo de cálculo rank 1: 23.208 s
+Tempo de cálculo rank 2: 26.608 s
+Tempo de cálculo rank 3: 48.267 s
+Tempo de cálculo rank 4: 48.724 s
+Tempo de cálculo rank 5: 32.846 s
+Tempo de cálculo rank 6: 55.620 s
+Tempo de cálculo rank 7: 35.898 s
+Tempo de cálculo rank 8: 51.449 s
+Tempo de cálculo rank 9: 62.848 s
+Tempo de cálculo rank 10: 63.785 s
+Tempo de cálculo rank 11: 71.763 s
+Tempo de cálculo rank 12: 69.088 s
+Tempo de cálculo rank 13: 45.611 s
+Tempo de cálculo rank 14: 71.572 s
+Tempo de cálculo rank 15: 40.054 s
+Tempo de cálculo rank 16: 39.295 s
+Tempo de cálculo rank 17: 38.051 s
+Tempo de cálculo rank 18: 67.323 s
+Tempo de cálculo rank 19: 47.857 s
+Tempo de cálculo rank 20: 68.968 s
+Tempo de cálculo rank 21: 69.058 s
+Tempo de cálculo rank 22: 68.194 s
+Tempo de cálculo rank 23: 38.861 s
+Tempo de cálculo rank 24: 37.078 s
+Tempo de cálculo rank 25: 65.739 s
+Tempo de cálculo rank 26: 52.387 s
+Tempo de cálculo rank 27: 58.120 s
+Tempo de cálculo rank 28: 59.350 s
+Tempo de cálculo rank 29: 57.354 s
+Tempo de cálculo rank 30: 51.810 s
+Tempo de cálculo rank 31: 53.499 s
+Rank mais lento no cálculo: 11 (71.763 s)
+Tempo de distribuição rank 0: 34.044 s
+Tempo de distribuição rank 1: 1.401 s
+Tempo de distribuição rank 2: 1.679 s
+Tempo de distribuição rank 3: 2.128 s
+Tempo de distribuição rank 4: 2.560 s
+Tempo de distribuição rank 5: 3.000 s
+Tempo de distribuição rank 6: 3.529 s
+Tempo de distribuição rank 7: 4.079 s
+Tempo de distribuição rank 8: 4.368 s
+Tempo de distribuição rank 9: 5.080 s
+Tempo de distribuição rank 10: 5.729 s
+Tempo de distribuição rank 11: 6.559 s
+Tempo de distribuição rank 12: 7.686 s
+Tempo de distribuição rank 13: 8.480 s
+Tempo de distribuição rank 14: 9.462 s
+Tempo de distribuição rank 15: 10.336 s
+Tempo de distribuição rank 16: 11.629 s
+Tempo de distribuição rank 17: 12.688 s
+Tempo de distribuição rank 18: 13.857 s
+Tempo de distribuição rank 19: 14.573 s
+Tempo de distribuição rank 20: 15.984 s
+Tempo de distribuição rank 21: 17.399 s
+Tempo de distribuição rank 22: 18.641 s
+Tempo de distribuição rank 23: 19.780 s
+Tempo de distribuição rank 24: 20.814 s
+Tempo de distribuição rank 25: 22.480 s
+Tempo de distribuição rank 26: 24.691 s
+Tempo de distribuição rank 27: 27.172 s
+Tempo de distribuição rank 28: 28.691 s
+Tempo de distribuição rank 29: 30.390 s
+Tempo de distribuição rank 30: 32.660 s
+Tempo de distribuição rank 31: 35.125 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 3
+Paralelo: N=5000, processos=32, host=atlantica03
+Rank 1: host=atlantica03, Tempo de distribuição=1.882 s, Tempo de cálculo=31.681 s
+Rank 2: host=atlantica03, Tempo de distribuição=2.251 s, Tempo de cálculo=36.626 s
+Rank 3: host=atlantica03, Tempo de distribuição=2.499 s, Tempo de cálculo=30.203 s
+Rank 4: host=atlantica03, Tempo de distribuição=3.034 s, Tempo de cálculo=58.048 s
+Rank 5: host=atlantica03, Tempo de distribuição=3.545 s, Tempo de cálculo=55.799 s
+Rank 6: host=atlantica03, Tempo de distribuição=4.003 s, Tempo de cálculo=55.227 s
+Rank 7: host=atlantica03, Tempo de distribuição=4.297 s, Tempo de cálculo=40.198 s
+Rank 8: host=atlantica03, Tempo de distribuição=5.058 s, Tempo de cálculo=59.615 s
+Rank 9: host=atlantica03, Tempo de distribuição=5.666 s, Tempo de cálculo=39.178 s
+Rank 10: host=atlantica03, Tempo de distribuição=6.183 s, Tempo de cálculo=41.911 s
+Rank 11: host=atlantica03, Tempo de distribuição=7.131 s, Tempo de cálculo=41.307 s
+Rank 12: host=atlantica03, Tempo de distribuição=7.790 s, Tempo de cálculo=47.527 s
+Rank 13: host=atlantica03, Tempo de distribuição=8.197 s, Tempo de cálculo=71.898 s
+Rank 14: host=atlantica03, Tempo de distribuição=8.912 s, Tempo de cálculo=59.552 s
+Rank 15: host=atlantica03, Tempo de distribuição=9.274 s, Tempo de cálculo=40.619 s
+Rank 16: host=atlantica03, Tempo de distribuição=10.160 s, Tempo de cálculo=43.247 s
+Rank 17: host=atlantica03, Tempo de distribuição=11.056 s, Tempo de cálculo=67.210 s
+Rank 18: host=atlantica03, Tempo de distribuição=11.984 s, Tempo de cálculo=68.881 s
+Rank 19: host=atlantica03, Tempo de distribuição=12.759 s, Tempo de cálculo=69.687 s
+Rank 20: host=atlantica03, Tempo de distribuição=13.907 s, Tempo de cálculo=65.508 s
+Rank 21: host=atlantica03, Tempo de distribuição=15.489 s, Tempo de cálculo=66.280 s
+Rank 22: host=atlantica03, Tempo de distribuição=16.961 s, Tempo de cálculo=68.089 s
+Rank 23: host=atlantica03, Tempo de distribuição=18.567 s, Tempo de cálculo=47.609 s
+Rank 24: host=atlantica03, Tempo de distribuição=20.709 s, Tempo de cálculo=55.946 s
+Rank 25: host=atlantica03, Tempo de distribuição=22.185 s, Tempo de cálculo=64.951 s
+Rank 26: host=atlantica03, Tempo de distribuição=23.454 s, Tempo de cálculo=64.111 s
+Rank 27: host=atlantica03, Tempo de distribuição=25.954 s, Tempo de cálculo=55.809 s
+Rank 28: host=atlantica03, Tempo de distribuição=27.836 s, Tempo de cálculo=54.236 s
+Rank 29: host=atlantica03, Tempo de distribuição=30.382 s, Tempo de cálculo=59.025 s
+Rank 30: host=atlantica03, Tempo de distribuição=32.409 s, Tempo de cálculo=55.435 s
+Rank 31: host=atlantica03, Tempo de distribuição=34.198 s, Tempo de cálculo=55.300 s
+Tempo de geração:       1.601 s
+Tempo de distribuição:  32.574 s
+Tempo de cálculo:       29.260 s
+Tempo de coleta:        26.053 s
+Tempo total:            89.510 s
+Tempo de cálculo rank 0: 29.260 s
+Tempo de cálculo rank 1: 31.681 s
+Tempo de cálculo rank 2: 36.626 s
+Tempo de cálculo rank 3: 30.203 s
+Tempo de cálculo rank 4: 58.048 s
+Tempo de cálculo rank 5: 55.799 s
+Tempo de cálculo rank 6: 55.227 s
+Tempo de cálculo rank 7: 40.198 s
+Tempo de cálculo rank 8: 59.615 s
+Tempo de cálculo rank 9: 39.178 s
+Tempo de cálculo rank 10: 41.911 s
+Tempo de cálculo rank 11: 41.307 s
+Tempo de cálculo rank 12: 47.527 s
+Tempo de cálculo rank 13: 71.898 s
+Tempo de cálculo rank 14: 59.552 s
+Tempo de cálculo rank 15: 40.619 s
+Tempo de cálculo rank 16: 43.247 s
+Tempo de cálculo rank 17: 67.210 s
+Tempo de cálculo rank 18: 68.881 s
+Tempo de cálculo rank 19: 69.687 s
+Tempo de cálculo rank 20: 65.508 s
+Tempo de cálculo rank 21: 66.280 s
+Tempo de cálculo rank 22: 68.089 s
+Tempo de cálculo rank 23: 47.609 s
+Tempo de cálculo rank 24: 55.946 s
+Tempo de cálculo rank 25: 64.951 s
+Tempo de cálculo rank 26: 64.111 s
+Tempo de cálculo rank 27: 55.809 s
+Tempo de cálculo rank 28: 54.236 s
+Tempo de cálculo rank 29: 59.025 s
+Tempo de cálculo rank 30: 55.435 s
+Tempo de cálculo rank 31: 55.300 s
+Rank mais lento no cálculo: 13 (71.898 s)
+Tempo de distribuição rank 0: 32.574 s
+Tempo de distribuição rank 1: 1.882 s
+Tempo de distribuição rank 2: 2.251 s
+Tempo de distribuição rank 3: 2.499 s
+Tempo de distribuição rank 4: 3.034 s
+Tempo de distribuição rank 5: 3.545 s
+Tempo de distribuição rank 6: 4.003 s
+Tempo de distribuição rank 7: 4.297 s
+Tempo de distribuição rank 8: 5.058 s
+Tempo de distribuição rank 9: 5.666 s
+Tempo de distribuição rank 10: 6.183 s
+Tempo de distribuição rank 11: 7.131 s
+Tempo de distribuição rank 12: 7.790 s
+Tempo de distribuição rank 13: 8.197 s
+Tempo de distribuição rank 14: 8.912 s
+Tempo de distribuição rank 15: 9.274 s
+Tempo de distribuição rank 16: 10.160 s
+Tempo de distribuição rank 17: 11.056 s
+Tempo de distribuição rank 18: 11.984 s
+Tempo de distribuição rank 19: 12.759 s
+Tempo de distribuição rank 20: 13.907 s
+Tempo de distribuição rank 21: 15.489 s
+Tempo de distribuição rank 22: 16.961 s
+Tempo de distribuição rank 23: 18.567 s
+Tempo de distribuição rank 24: 20.709 s
+Tempo de distribuição rank 25: 22.185 s
+Tempo de distribuição rank 26: 23.454 s
+Tempo de distribuição rank 27: 25.954 s
+Tempo de distribuição rank 28: 27.836 s
+Tempo de distribuição rank 29: 30.382 s
+Tempo de distribuição rank 30: 32.409 s
+Tempo de distribuição rank 31: 34.198 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 4
+Paralelo: N=5000, processos=32, host=atlantica03
+Rank 1: host=atlantica03, Tempo de distribuição=1.668 s, Tempo de cálculo=34.694 s
+Rank 2: host=atlantica03, Tempo de distribuição=2.062 s, Tempo de cálculo=30.862 s
+Rank 3: host=atlantica03, Tempo de distribuição=2.832 s, Tempo de cálculo=44.548 s
+Rank 4: host=atlantica03, Tempo de distribuição=4.083 s, Tempo de cálculo=50.824 s
+Rank 5: host=atlantica03, Tempo de distribuição=4.282 s, Tempo de cálculo=28.938 s
+Rank 6: host=atlantica03, Tempo de distribuição=4.703 s, Tempo de cálculo=41.503 s
+Rank 7: host=atlantica03, Tempo de distribuição=5.140 s, Tempo de cálculo=40.212 s
+Rank 8: host=atlantica03, Tempo de distribuição=5.925 s, Tempo de cálculo=53.257 s
+Rank 9: host=atlantica03, Tempo de distribuição=6.332 s, Tempo de cálculo=39.748 s
+Rank 10: host=atlantica03, Tempo de distribuição=7.028 s, Tempo de cálculo=39.070 s
+Rank 11: host=atlantica03, Tempo de distribuição=7.840 s, Tempo de cálculo=58.516 s
+Rank 12: host=atlantica03, Tempo de distribuição=8.512 s, Tempo de cálculo=41.723 s
+Rank 13: host=atlantica03, Tempo de distribuição=9.346 s, Tempo de cálculo=39.261 s
+Rank 14: host=atlantica03, Tempo de distribuição=10.416 s, Tempo de cálculo=64.661 s
+Rank 15: host=atlantica03, Tempo de distribuição=11.428 s, Tempo de cálculo=37.479 s
+Rank 16: host=atlantica03, Tempo de distribuição=12.548 s, Tempo de cálculo=40.656 s
+Rank 17: host=atlantica03, Tempo de distribuição=13.509 s, Tempo de cálculo=58.229 s
+Rank 18: host=atlantica03, Tempo de distribuição=14.608 s, Tempo de cálculo=39.575 s
+Rank 19: host=atlantica03, Tempo de distribuição=15.824 s, Tempo de cálculo=63.816 s
+Rank 20: host=atlantica03, Tempo de distribuição=16.983 s, Tempo de cálculo=62.831 s
+Rank 21: host=atlantica03, Tempo de distribuição=18.398 s, Tempo de cálculo=68.496 s
+Rank 22: host=atlantica03, Tempo de distribuição=19.624 s, Tempo de cálculo=64.859 s
+Rank 23: host=atlantica03, Tempo de distribuição=20.787 s, Tempo de cálculo=50.661 s
+Rank 24: host=atlantica03, Tempo de distribuição=21.688 s, Tempo de cálculo=64.374 s
+Rank 25: host=atlantica03, Tempo de distribuição=24.908 s, Tempo de cálculo=50.139 s
+Rank 26: host=atlantica03, Tempo de distribuição=26.997 s, Tempo de cálculo=48.828 s
+Rank 27: host=atlantica03, Tempo de distribuição=28.601 s, Tempo de cálculo=57.352 s
+Rank 28: host=atlantica03, Tempo de distribuição=31.506 s, Tempo de cálculo=52.456 s
+Rank 29: host=atlantica03, Tempo de distribuição=33.667 s, Tempo de cálculo=54.216 s
+Rank 30: host=atlantica03, Tempo de distribuição=35.792 s, Tempo de cálculo=40.271 s
+Rank 31: host=atlantica03, Tempo de distribuição=37.676 s, Tempo de cálculo=51.704 s
+Tempo de geração:       1.122 s
+Tempo de distribuição:  36.554 s
+Tempo de cálculo:       51.069 s
+Tempo de coleta:        0.635 s
+Tempo total:            89.390 s
+Tempo de cálculo rank 0: 51.069 s
+Tempo de cálculo rank 1: 34.694 s
+Tempo de cálculo rank 2: 30.862 s
+Tempo de cálculo rank 3: 44.548 s
+Tempo de cálculo rank 4: 50.824 s
+Tempo de cálculo rank 5: 28.938 s
+Tempo de cálculo rank 6: 41.503 s
+Tempo de cálculo rank 7: 40.212 s
+Tempo de cálculo rank 8: 53.257 s
+Tempo de cálculo rank 9: 39.748 s
+Tempo de cálculo rank 10: 39.070 s
+Tempo de cálculo rank 11: 58.516 s
+Tempo de cálculo rank 12: 41.723 s
+Tempo de cálculo rank 13: 39.261 s
+Tempo de cálculo rank 14: 64.661 s
+Tempo de cálculo rank 15: 37.479 s
+Tempo de cálculo rank 16: 40.656 s
+Tempo de cálculo rank 17: 58.229 s
+Tempo de cálculo rank 18: 39.575 s
+Tempo de cálculo rank 19: 63.816 s
+Tempo de cálculo rank 20: 62.831 s
+Tempo de cálculo rank 21: 68.496 s
+Tempo de cálculo rank 22: 64.859 s
+Tempo de cálculo rank 23: 50.661 s
+Tempo de cálculo rank 24: 64.374 s
+Tempo de cálculo rank 25: 50.139 s
+Tempo de cálculo rank 26: 48.828 s
+Tempo de cálculo rank 27: 57.352 s
+Tempo de cálculo rank 28: 52.456 s
+Tempo de cálculo rank 29: 54.216 s
+Tempo de cálculo rank 30: 40.271 s
+Tempo de cálculo rank 31: 51.704 s
+Rank mais lento no cálculo: 21 (68.496 s)
+Tempo de distribuição rank 0: 36.554 s
+Tempo de distribuição rank 1: 1.668 s
+Tempo de distribuição rank 2: 2.062 s
+Tempo de distribuição rank 3: 2.832 s
+Tempo de distribuição rank 4: 4.083 s
+Tempo de distribuição rank 5: 4.282 s
+Tempo de distribuição rank 6: 4.703 s
+Tempo de distribuição rank 7: 5.140 s
+Tempo de distribuição rank 8: 5.925 s
+Tempo de distribuição rank 9: 6.332 s
+Tempo de distribuição rank 10: 7.028 s
+Tempo de distribuição rank 11: 7.840 s
+Tempo de distribuição rank 12: 8.512 s
+Tempo de distribuição rank 13: 9.346 s
+Tempo de distribuição rank 14: 10.416 s
+Tempo de distribuição rank 15: 11.428 s
+Tempo de distribuição rank 16: 12.548 s
+Tempo de distribuição rank 17: 13.509 s
+Tempo de distribuição rank 18: 14.608 s
+Tempo de distribuição rank 19: 15.824 s
+Tempo de distribuição rank 20: 16.983 s
+Tempo de distribuição rank 21: 18.398 s
+Tempo de distribuição rank 22: 19.624 s
+Tempo de distribuição rank 23: 20.787 s
+Tempo de distribuição rank 24: 21.688 s
+Tempo de distribuição rank 25: 24.908 s
+Tempo de distribuição rank 26: 26.997 s
+Tempo de distribuição rank 27: 28.601 s
+Tempo de distribuição rank 28: 31.506 s
+Tempo de distribuição rank 29: 33.667 s
+Tempo de distribuição rank 30: 35.792 s
+Tempo de distribuição rank 31: 37.676 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 5
+Paralelo: N=5000, processos=32, host=atlantica03
+Rank 1: host=atlantica03, Tempo de distribuição=1.862 s, Tempo de cálculo=43.565 s
+Rank 2: host=atlantica03, Tempo de distribuição=2.231 s, Tempo de cálculo=29.134 s
+Rank 3: host=atlantica03, Tempo de distribuição=2.476 s, Tempo de cálculo=50.784 s
+Rank 4: host=atlantica03, Tempo de distribuição=2.965 s, Tempo de cálculo=36.615 s
+Rank 5: host=atlantica03, Tempo de distribuição=3.375 s, Tempo de cálculo=52.481 s
+Rank 6: host=atlantica03, Tempo de distribuição=3.842 s, Tempo de cálculo=56.407 s
+Rank 7: host=atlantica03, Tempo de distribuição=4.368 s, Tempo de cálculo=38.510 s
+Rank 8: host=atlantica03, Tempo de distribuição=4.961 s, Tempo de cálculo=35.316 s
+Rank 9: host=atlantica03, Tempo de distribuição=5.798 s, Tempo de cálculo=60.979 s
+Rank 10: host=atlantica03, Tempo de distribuição=6.570 s, Tempo de cálculo=38.112 s
+Rank 11: host=atlantica03, Tempo de distribuição=7.235 s, Tempo de cálculo=66.623 s
+Rank 12: host=atlantica03, Tempo de distribuição=7.651 s, Tempo de cálculo=42.084 s
+Rank 13: host=atlantica03, Tempo de distribuição=8.507 s, Tempo de cálculo=64.205 s
+Rank 14: host=atlantica03, Tempo de distribuição=9.554 s, Tempo de cálculo=67.284 s
+Rank 15: host=atlantica03, Tempo de distribuição=10.382 s, Tempo de cálculo=38.686 s
+Rank 16: host=atlantica03, Tempo de distribuição=11.500 s, Tempo de cálculo=69.087 s
+Rank 17: host=atlantica03, Tempo de distribuição=12.569 s, Tempo de cálculo=40.840 s
+Rank 18: host=atlantica03, Tempo de distribuição=13.590 s, Tempo de cálculo=42.917 s
+Rank 19: host=atlantica03, Tempo de distribuição=14.600 s, Tempo de cálculo=64.714 s
+Rank 20: host=atlantica03, Tempo de distribuição=15.735 s, Tempo de cálculo=65.604 s
+Rank 21: host=atlantica03, Tempo de distribuição=17.072 s, Tempo de cálculo=66.819 s
+Rank 22: host=atlantica03, Tempo de distribuição=18.108 s, Tempo de cálculo=62.569 s
+Rank 23: host=atlantica03, Tempo de distribuição=19.601 s, Tempo de cálculo=65.502 s
+Rank 24: host=atlantica03, Tempo de distribuição=20.852 s, Tempo de cálculo=35.541 s
+Rank 25: host=atlantica03, Tempo de distribuição=22.419 s, Tempo de cálculo=34.228 s
+Rank 26: host=atlantica03, Tempo de distribuição=24.047 s, Tempo de cálculo=39.375 s
+Rank 27: host=atlantica03, Tempo de distribuição=26.274 s, Tempo de cálculo=58.960 s
+Rank 28: host=atlantica03, Tempo de distribuição=28.763 s, Tempo de cálculo=56.983 s
+Rank 29: host=atlantica03, Tempo de distribuição=31.925 s, Tempo de cálculo=48.664 s
+Rank 30: host=atlantica03, Tempo de distribuição=34.774 s, Tempo de cálculo=53.552 s
+Rank 31: host=atlantica03, Tempo de distribuição=38.265 s, Tempo de cálculo=48.122 s
+Tempo de geração:       1.492 s
+Tempo de distribuição:  36.781 s
+Tempo de cálculo:       50.523 s
+Tempo de coleta:        0.462 s
+Tempo total:            89.267 s
+Tempo de cálculo rank 0: 50.523 s
+Tempo de cálculo rank 1: 43.565 s
+Tempo de cálculo rank 2: 29.134 s
+Tempo de cálculo rank 3: 50.784 s
+Tempo de cálculo rank 4: 36.615 s
+Tempo de cálculo rank 5: 52.481 s
+Tempo de cálculo rank 6: 56.407 s
+Tempo de cálculo rank 7: 38.510 s
+Tempo de cálculo rank 8: 35.316 s
+Tempo de cálculo rank 9: 60.979 s
+Tempo de cálculo rank 10: 38.112 s
+Tempo de cálculo rank 11: 66.623 s
+Tempo de cálculo rank 12: 42.084 s
+Tempo de cálculo rank 13: 64.205 s
+Tempo de cálculo rank 14: 67.284 s
+Tempo de cálculo rank 15: 38.686 s
+Tempo de cálculo rank 16: 69.087 s
+Tempo de cálculo rank 17: 40.840 s
+Tempo de cálculo rank 18: 42.917 s
+Tempo de cálculo rank 19: 64.714 s
+Tempo de cálculo rank 20: 65.604 s
+Tempo de cálculo rank 21: 66.819 s
+Tempo de cálculo rank 22: 62.569 s
+Tempo de cálculo rank 23: 65.502 s
+Tempo de cálculo rank 24: 35.541 s
+Tempo de cálculo rank 25: 34.228 s
+Tempo de cálculo rank 26: 39.375 s
+Tempo de cálculo rank 27: 58.960 s
+Tempo de cálculo rank 28: 56.983 s
+Tempo de cálculo rank 29: 48.664 s
+Tempo de cálculo rank 30: 53.552 s
+Tempo de cálculo rank 31: 48.122 s
+Rank mais lento no cálculo: 16 (69.087 s)
+Tempo de distribuição rank 0: 36.781 s
+Tempo de distribuição rank 1: 1.862 s
+Tempo de distribuição rank 2: 2.231 s
+Tempo de distribuição rank 3: 2.476 s
+Tempo de distribuição rank 4: 2.965 s
+Tempo de distribuição rank 5: 3.375 s
+Tempo de distribuição rank 6: 3.842 s
+Tempo de distribuição rank 7: 4.368 s
+Tempo de distribuição rank 8: 4.961 s
+Tempo de distribuição rank 9: 5.798 s
+Tempo de distribuição rank 10: 6.570 s
+Tempo de distribuição rank 11: 7.235 s
+Tempo de distribuição rank 12: 7.651 s
+Tempo de distribuição rank 13: 8.507 s
+Tempo de distribuição rank 14: 9.554 s
+Tempo de distribuição rank 15: 10.382 s
+Tempo de distribuição rank 16: 11.500 s
+Tempo de distribuição rank 17: 12.569 s
+Tempo de distribuição rank 18: 13.590 s
+Tempo de distribuição rank 19: 14.600 s
+Tempo de distribuição rank 20: 15.735 s
+Tempo de distribuição rank 21: 17.072 s
+Tempo de distribuição rank 22: 18.108 s
+Tempo de distribuição rank 23: 19.601 s
+Tempo de distribuição rank 24: 20.852 s
+Tempo de distribuição rank 25: 22.419 s
+Tempo de distribuição rank 26: 24.047 s
+Tempo de distribuição rank 27: 26.274 s
+Tempo de distribuição rank 28: 28.763 s
+Tempo de distribuição rank 29: 31.925 s
+Tempo de distribuição rank 30: 34.774 s
+Tempo de distribuição rank 31: 38.265 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 6
+Paralelo: N=5000, processos=32, host=atlantica03
+Rank 1: host=atlantica03, Tempo de distribuição=1.605 s, Tempo de cálculo=24.751 s
+Rank 2: host=atlantica03, Tempo de distribuição=1.990 s, Tempo de cálculo=44.528 s
+Rank 3: host=atlantica03, Tempo de distribuição=2.375 s, Tempo de cálculo=46.331 s
+Rank 4: host=atlantica03, Tempo de distribuição=2.679 s, Tempo de cálculo=33.099 s
+Rank 5: host=atlantica03, Tempo de distribuição=3.163 s, Tempo de cálculo=51.019 s
+Rank 6: host=atlantica03, Tempo de distribuição=3.925 s, Tempo de cálculo=32.107 s
+Rank 7: host=atlantica03, Tempo de distribuição=4.365 s, Tempo de cálculo=53.883 s
+Rank 8: host=atlantica03, Tempo de distribuição=5.234 s, Tempo de cálculo=38.341 s
+Rank 9: host=atlantica03, Tempo de distribuição=6.115 s, Tempo de cálculo=54.395 s
+Rank 10: host=atlantica03, Tempo de distribuição=7.088 s, Tempo de cálculo=62.601 s
+Rank 11: host=atlantica03, Tempo de distribuição=7.712 s, Tempo de cálculo=60.692 s
+Rank 12: host=atlantica03, Tempo de distribuição=8.604 s, Tempo de cálculo=36.050 s
+Rank 13: host=atlantica03, Tempo de distribuição=9.623 s, Tempo de cálculo=63.699 s
+Rank 14: host=atlantica03, Tempo de distribuição=10.632 s, Tempo de cálculo=66.268 s
+Rank 15: host=atlantica03, Tempo de distribuição=11.505 s, Tempo de cálculo=38.721 s
+Rank 16: host=atlantica03, Tempo de distribuição=12.466 s, Tempo de cálculo=64.073 s
+Rank 17: host=atlantica03, Tempo de distribuição=13.175 s, Tempo de cálculo=36.692 s
+Rank 18: host=atlantica03, Tempo de distribuição=14.307 s, Tempo de cálculo=66.613 s
+Rank 19: host=atlantica03, Tempo de distribuição=15.485 s, Tempo de cálculo=65.903 s
+Rank 20: host=atlantica03, Tempo de distribuição=16.802 s, Tempo de cálculo=67.630 s
+Rank 21: host=atlantica03, Tempo de distribuição=18.450 s, Tempo de cálculo=66.580 s
+Rank 22: host=atlantica03, Tempo de distribuição=19.106 s, Tempo de cálculo=37.682 s
+Rank 23: host=atlantica03, Tempo de distribuição=20.579 s, Tempo de cálculo=63.945 s
+Rank 24: host=atlantica03, Tempo de distribuição=21.457 s, Tempo de cálculo=35.626 s
+Rank 25: host=atlantica03, Tempo de distribuição=22.543 s, Tempo de cálculo=36.496 s
+Rank 26: host=atlantica03, Tempo de distribuição=24.757 s, Tempo de cálculo=42.811 s
+Rank 27: host=atlantica03, Tempo de distribuição=27.639 s, Tempo de cálculo=59.004 s
+Rank 28: host=atlantica03, Tempo de distribuição=30.063 s, Tempo de cálculo=56.743 s
+Rank 29: host=atlantica03, Tempo de distribuição=32.452 s, Tempo de cálculo=48.360 s
+Rank 30: host=atlantica03, Tempo de distribuição=34.952 s, Tempo de cálculo=49.903 s
+Rank 31: host=atlantica03, Tempo de distribuição=37.279 s, Tempo de cálculo=49.529 s
+Tempo de geração:       1.262 s
+Tempo de distribuição:  36.033 s
+Tempo de cálculo:       35.470 s
+Tempo de coleta:        14.056 s
+Tempo total:            86.851 s
+Tempo de cálculo rank 0: 35.470 s
+Tempo de cálculo rank 1: 24.751 s
+Tempo de cálculo rank 2: 44.528 s
+Tempo de cálculo rank 3: 46.331 s
+Tempo de cálculo rank 4: 33.099 s
+Tempo de cálculo rank 5: 51.019 s
+Tempo de cálculo rank 6: 32.107 s
+Tempo de cálculo rank 7: 53.883 s
+Tempo de cálculo rank 8: 38.341 s
+Tempo de cálculo rank 9: 54.395 s
+Tempo de cálculo rank 10: 62.601 s
+Tempo de cálculo rank 11: 60.692 s
+Tempo de cálculo rank 12: 36.050 s
+Tempo de cálculo rank 13: 63.699 s
+Tempo de cálculo rank 14: 66.268 s
+Tempo de cálculo rank 15: 38.721 s
+Tempo de cálculo rank 16: 64.073 s
+Tempo de cálculo rank 17: 36.692 s
+Tempo de cálculo rank 18: 66.613 s
+Tempo de cálculo rank 19: 65.903 s
+Tempo de cálculo rank 20: 67.630 s
+Tempo de cálculo rank 21: 66.580 s
+Tempo de cálculo rank 22: 37.682 s
+Tempo de cálculo rank 23: 63.945 s
+Tempo de cálculo rank 24: 35.626 s
+Tempo de cálculo rank 25: 36.496 s
+Tempo de cálculo rank 26: 42.811 s
+Tempo de cálculo rank 27: 59.004 s
+Tempo de cálculo rank 28: 56.743 s
+Tempo de cálculo rank 29: 48.360 s
+Tempo de cálculo rank 30: 49.903 s
+Tempo de cálculo rank 31: 49.529 s
+Rank mais lento no cálculo: 20 (67.630 s)
+Tempo de distribuição rank 0: 36.033 s
+Tempo de distribuição rank 1: 1.605 s
+Tempo de distribuição rank 2: 1.990 s
+Tempo de distribuição rank 3: 2.375 s
+Tempo de distribuição rank 4: 2.679 s
+Tempo de distribuição rank 5: 3.163 s
+Tempo de distribuição rank 6: 3.925 s
+Tempo de distribuição rank 7: 4.365 s
+Tempo de distribuição rank 8: 5.234 s
+Tempo de distribuição rank 9: 6.115 s
+Tempo de distribuição rank 10: 7.088 s
+Tempo de distribuição rank 11: 7.712 s
+Tempo de distribuição rank 12: 8.604 s
+Tempo de distribuição rank 13: 9.623 s
+Tempo de distribuição rank 14: 10.632 s
+Tempo de distribuição rank 15: 11.505 s
+Tempo de distribuição rank 16: 12.466 s
+Tempo de distribuição rank 17: 13.175 s
+Tempo de distribuição rank 18: 14.307 s
+Tempo de distribuição rank 19: 15.485 s
+Tempo de distribuição rank 20: 16.802 s
+Tempo de distribuição rank 21: 18.450 s
+Tempo de distribuição rank 22: 19.106 s
+Tempo de distribuição rank 23: 20.579 s
+Tempo de distribuição rank 24: 21.457 s
+Tempo de distribuição rank 25: 22.543 s
+Tempo de distribuição rank 26: 24.757 s
+Tempo de distribuição rank 27: 27.639 s
+Tempo de distribuição rank 28: 30.063 s
+Tempo de distribuição rank 29: 32.452 s
+Tempo de distribuição rank 30: 34.952 s
+Tempo de distribuição rank 31: 37.279 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 7
+Paralelo: N=5000, processos=32, host=atlantica03
+Rank 1: host=atlantica03, Tempo de distribuição=1.475 s, Tempo de cálculo=39.805 s
+Rank 2: host=atlantica03, Tempo de distribuição=1.835 s, Tempo de cálculo=40.879 s
+Rank 3: host=atlantica03, Tempo de distribuição=2.190 s, Tempo de cálculo=36.885 s
+Rank 4: host=atlantica03, Tempo de distribuição=2.578 s, Tempo de cálculo=51.517 s
+Rank 5: host=atlantica03, Tempo de distribuição=2.843 s, Tempo de cálculo=37.462 s
+Rank 6: host=atlantica03, Tempo de distribuição=3.454 s, Tempo de cálculo=38.225 s
+Rank 7: host=atlantica03, Tempo de distribuição=3.916 s, Tempo de cálculo=60.392 s
+Rank 8: host=atlantica03, Tempo de distribuição=4.285 s, Tempo de cálculo=69.989 s
+Rank 9: host=atlantica03, Tempo de distribuição=4.940 s, Tempo de cálculo=41.033 s
+Rank 10: host=atlantica03, Tempo de distribuição=5.281 s, Tempo de cálculo=47.495 s
+Rank 11: host=atlantica03, Tempo de distribuição=6.057 s, Tempo de cálculo=39.893 s
+Rank 12: host=atlantica03, Tempo de distribuição=7.172 s, Tempo de cálculo=62.468 s
+Rank 13: host=atlantica03, Tempo de distribuição=8.189 s, Tempo de cálculo=46.352 s
+Rank 14: host=atlantica03, Tempo de distribuição=8.631 s, Tempo de cálculo=48.905 s
+Rank 15: host=atlantica03, Tempo de distribuição=9.049 s, Tempo de cálculo=59.906 s
+Rank 16: host=atlantica03, Tempo de distribuição=9.785 s, Tempo de cálculo=68.631 s
+Rank 17: host=atlantica03, Tempo de distribuição=10.870 s, Tempo de cálculo=62.094 s
+Rank 18: host=atlantica03, Tempo de distribuição=11.907 s, Tempo de cálculo=47.645 s
+Rank 19: host=atlantica03, Tempo de distribuição=12.553 s, Tempo de cálculo=42.085 s
+Rank 20: host=atlantica03, Tempo de distribuição=13.917 s, Tempo de cálculo=43.633 s
+Rank 21: host=atlantica03, Tempo de distribuição=14.681 s, Tempo de cálculo=62.082 s
+Rank 22: host=atlantica03, Tempo de distribuição=15.703 s, Tempo de cálculo=67.933 s
+Rank 23: host=atlantica03, Tempo de distribuição=17.007 s, Tempo de cálculo=39.569 s
+Rank 24: host=atlantica03, Tempo de distribuição=18.309 s, Tempo de cálculo=67.180 s
+Rank 25: host=atlantica03, Tempo de distribuição=19.843 s, Tempo de cálculo=65.484 s
+Rank 26: host=atlantica03, Tempo de distribuição=22.396 s, Tempo de cálculo=46.892 s
+Rank 27: host=atlantica03, Tempo de distribuição=24.159 s, Tempo de cálculo=63.033 s
+Rank 28: host=atlantica03, Tempo de distribuição=27.786 s, Tempo de cálculo=50.813 s
+Rank 29: host=atlantica03, Tempo de distribuição=31.066 s, Tempo de cálculo=57.507 s
+Rank 30: host=atlantica03, Tempo de distribuição=32.726 s, Tempo de cálculo=55.637 s
+Rank 31: host=atlantica03, Tempo de distribuição=34.433 s, Tempo de cálculo=54.339 s
+Tempo de geração:       1.127 s
+Tempo de distribuição:  33.296 s
+Tempo de cálculo:       53.184 s
+Tempo de coleta:        1.157 s
+Tempo total:            88.791 s
+Tempo de cálculo rank 0: 53.184 s
+Tempo de cálculo rank 1: 39.805 s
+Tempo de cálculo rank 2: 40.879 s
+Tempo de cálculo rank 3: 36.885 s
+Tempo de cálculo rank 4: 51.517 s
+Tempo de cálculo rank 5: 37.462 s
+Tempo de cálculo rank 6: 38.225 s
+Tempo de cálculo rank 7: 60.392 s
+Tempo de cálculo rank 8: 69.989 s
+Tempo de cálculo rank 9: 41.033 s
+Tempo de cálculo rank 10: 47.495 s
+Tempo de cálculo rank 11: 39.893 s
+Tempo de cálculo rank 12: 62.468 s
+Tempo de cálculo rank 13: 46.352 s
+Tempo de cálculo rank 14: 48.905 s
+Tempo de cálculo rank 15: 59.906 s
+Tempo de cálculo rank 16: 68.631 s
+Tempo de cálculo rank 17: 62.094 s
+Tempo de cálculo rank 18: 47.645 s
+Tempo de cálculo rank 19: 42.085 s
+Tempo de cálculo rank 20: 43.633 s
+Tempo de cálculo rank 21: 62.082 s
+Tempo de cálculo rank 22: 67.933 s
+Tempo de cálculo rank 23: 39.569 s
+Tempo de cálculo rank 24: 67.180 s
+Tempo de cálculo rank 25: 65.484 s
+Tempo de cálculo rank 26: 46.892 s
+Tempo de cálculo rank 27: 63.033 s
+Tempo de cálculo rank 28: 50.813 s
+Tempo de cálculo rank 29: 57.507 s
+Tempo de cálculo rank 30: 55.637 s
+Tempo de cálculo rank 31: 54.339 s
+Rank mais lento no cálculo: 8 (69.989 s)
+Tempo de distribuição rank 0: 33.296 s
+Tempo de distribuição rank 1: 1.475 s
+Tempo de distribuição rank 2: 1.835 s
+Tempo de distribuição rank 3: 2.190 s
+Tempo de distribuição rank 4: 2.578 s
+Tempo de distribuição rank 5: 2.843 s
+Tempo de distribuição rank 6: 3.454 s
+Tempo de distribuição rank 7: 3.916 s
+Tempo de distribuição rank 8: 4.285 s
+Tempo de distribuição rank 9: 4.940 s
+Tempo de distribuição rank 10: 5.281 s
+Tempo de distribuição rank 11: 6.057 s
+Tempo de distribuição rank 12: 7.172 s
+Tempo de distribuição rank 13: 8.189 s
+Tempo de distribuição rank 14: 8.631 s
+Tempo de distribuição rank 15: 9.049 s
+Tempo de distribuição rank 16: 9.785 s
+Tempo de distribuição rank 17: 10.870 s
+Tempo de distribuição rank 18: 11.907 s
+Tempo de distribuição rank 19: 12.553 s
+Tempo de distribuição rank 20: 13.917 s
+Tempo de distribuição rank 21: 14.681 s
+Tempo de distribuição rank 22: 15.703 s
+Tempo de distribuição rank 23: 17.007 s
+Tempo de distribuição rank 24: 18.309 s
+Tempo de distribuição rank 25: 19.843 s
+Tempo de distribuição rank 26: 22.396 s
+Tempo de distribuição rank 27: 24.159 s
+Tempo de distribuição rank 28: 27.786 s
+Tempo de distribuição rank 29: 31.066 s
+Tempo de distribuição rank 30: 32.726 s
+Tempo de distribuição rank 31: 34.433 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 8
+Paralelo: N=5000, processos=32, host=atlantica03
+Rank 1: host=atlantica03, Tempo de distribuição=1.479 s, Tempo de cálculo=33.314 s
+Rank 2: host=atlantica03, Tempo de distribuição=1.912 s, Tempo de cálculo=33.164 s
+Rank 3: host=atlantica03, Tempo de distribuição=2.463 s, Tempo de cálculo=44.076 s
+Rank 4: host=atlantica03, Tempo de distribuição=3.102 s, Tempo de cálculo=37.309 s
+Rank 5: host=atlantica03, Tempo de distribuição=3.330 s, Tempo de cálculo=38.707 s
+Rank 6: host=atlantica03, Tempo de distribuição=3.695 s, Tempo de cálculo=37.674 s
+Rank 7: host=atlantica03, Tempo de distribuição=4.293 s, Tempo de cálculo=48.718 s
+Rank 8: host=atlantica03, Tempo de distribuição=4.923 s, Tempo de cálculo=54.059 s
+Rank 9: host=atlantica03, Tempo de distribuição=5.399 s, Tempo de cálculo=49.172 s
+Rank 10: host=atlantica03, Tempo de distribuição=6.161 s, Tempo de cálculo=39.761 s
+Rank 11: host=atlantica03, Tempo de distribuição=7.057 s, Tempo de cálculo=63.686 s
+Rank 12: host=atlantica03, Tempo de distribuição=7.948 s, Tempo de cálculo=41.332 s
+Rank 13: host=atlantica03, Tempo de distribuição=8.612 s, Tempo de cálculo=68.013 s
+Rank 14: host=atlantica03, Tempo de distribuição=9.368 s, Tempo de cálculo=44.562 s
+Rank 15: host=atlantica03, Tempo de distribuição=10.291 s, Tempo de cálculo=65.931 s
+Rank 16: host=atlantica03, Tempo de distribuição=11.237 s, Tempo de cálculo=66.957 s
+Rank 17: host=atlantica03, Tempo de distribuição=12.363 s, Tempo de cálculo=68.974 s
+Rank 18: host=atlantica03, Tempo de distribuição=13.436 s, Tempo de cálculo=67.055 s
+Rank 19: host=atlantica03, Tempo de distribuição=14.690 s, Tempo de cálculo=38.109 s
+Rank 20: host=atlantica03, Tempo de distribuição=15.916 s, Tempo de cálculo=40.522 s
+Rank 21: host=atlantica03, Tempo de distribuição=17.391 s, Tempo de cálculo=38.710 s
+Rank 22: host=atlantica03, Tempo de distribuição=18.468 s, Tempo de cálculo=65.993 s
+Rank 23: host=atlantica03, Tempo de distribuição=20.122 s, Tempo de cálculo=67.919 s
+Rank 24: host=atlantica03, Tempo de distribuição=22.843 s, Tempo de cálculo=49.589 s
+Rank 25: host=atlantica03, Tempo de distribuição=24.178 s, Tempo de cálculo=64.039 s
+Rank 26: host=atlantica03, Tempo de distribuição=27.412 s, Tempo de cálculo=58.792 s
+Rank 27: host=atlantica03, Tempo de distribuição=31.156 s, Tempo de cálculo=57.479 s
+Rank 28: host=atlantica03, Tempo de distribuição=32.872 s, Tempo de cálculo=56.901 s
+Rank 29: host=atlantica03, Tempo de distribuição=34.477 s, Tempo de cálculo=54.826 s
+Rank 30: host=atlantica03, Tempo de distribuição=36.810 s, Tempo de cálculo=44.399 s
+Rank 31: host=atlantica03, Tempo de distribuição=38.621 s, Tempo de cálculo=41.320 s
+Tempo de geração:       1.035 s
+Tempo de distribuição:  37.586 s
+Tempo de cálculo:       51.624 s
+Tempo de coleta:        0.363 s
+Tempo total:            90.618 s
+Tempo de cálculo rank 0: 51.624 s
+Tempo de cálculo rank 1: 33.314 s
+Tempo de cálculo rank 2: 33.164 s
+Tempo de cálculo rank 3: 44.076 s
+Tempo de cálculo rank 4: 37.309 s
+Tempo de cálculo rank 5: 38.707 s
+Tempo de cálculo rank 6: 37.674 s
+Tempo de cálculo rank 7: 48.718 s
+Tempo de cálculo rank 8: 54.059 s
+Tempo de cálculo rank 9: 49.172 s
+Tempo de cálculo rank 10: 39.761 s
+Tempo de cálculo rank 11: 63.686 s
+Tempo de cálculo rank 12: 41.332 s
+Tempo de cálculo rank 13: 68.013 s
+Tempo de cálculo rank 14: 44.562 s
+Tempo de cálculo rank 15: 65.931 s
+Tempo de cálculo rank 16: 66.957 s
+Tempo de cálculo rank 17: 68.974 s
+Tempo de cálculo rank 18: 67.055 s
+Tempo de cálculo rank 19: 38.109 s
+Tempo de cálculo rank 20: 40.522 s
+Tempo de cálculo rank 21: 38.710 s
+Tempo de cálculo rank 22: 65.993 s
+Tempo de cálculo rank 23: 67.919 s
+Tempo de cálculo rank 24: 49.589 s
+Tempo de cálculo rank 25: 64.039 s
+Tempo de cálculo rank 26: 58.792 s
+Tempo de cálculo rank 27: 57.479 s
+Tempo de cálculo rank 28: 56.901 s
+Tempo de cálculo rank 29: 54.826 s
+Tempo de cálculo rank 30: 44.399 s
+Tempo de cálculo rank 31: 41.320 s
+Rank mais lento no cálculo: 17 (68.974 s)
+Tempo de distribuição rank 0: 37.586 s
+Tempo de distribuição rank 1: 1.479 s
+Tempo de distribuição rank 2: 1.912 s
+Tempo de distribuição rank 3: 2.463 s
+Tempo de distribuição rank 4: 3.102 s
+Tempo de distribuição rank 5: 3.330 s
+Tempo de distribuição rank 6: 3.695 s
+Tempo de distribuição rank 7: 4.293 s
+Tempo de distribuição rank 8: 4.923 s
+Tempo de distribuição rank 9: 5.399 s
+Tempo de distribuição rank 10: 6.161 s
+Tempo de distribuição rank 11: 7.057 s
+Tempo de distribuição rank 12: 7.948 s
+Tempo de distribuição rank 13: 8.612 s
+Tempo de distribuição rank 14: 9.368 s
+Tempo de distribuição rank 15: 10.291 s
+Tempo de distribuição rank 16: 11.237 s
+Tempo de distribuição rank 17: 12.363 s
+Tempo de distribuição rank 18: 13.436 s
+Tempo de distribuição rank 19: 14.690 s
+Tempo de distribuição rank 20: 15.916 s
+Tempo de distribuição rank 21: 17.391 s
+Tempo de distribuição rank 22: 18.468 s
+Tempo de distribuição rank 23: 20.122 s
+Tempo de distribuição rank 24: 22.843 s
+Tempo de distribuição rank 25: 24.178 s
+Tempo de distribuição rank 26: 27.412 s
+Tempo de distribuição rank 27: 31.156 s
+Tempo de distribuição rank 28: 32.872 s
+Tempo de distribuição rank 29: 34.477 s
+Tempo de distribuição rank 30: 36.810 s
+Tempo de distribuição rank 31: 38.621 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 9
+Paralelo: N=5000, processos=32, host=atlantica03
+Rank 1: host=atlantica03, Tempo de distribuição=1.919 s, Tempo de cálculo=33.834 s
+Rank 2: host=atlantica03, Tempo de distribuição=2.261 s, Tempo de cálculo=38.756 s
+Rank 3: host=atlantica03, Tempo de distribuição=2.636 s, Tempo de cálculo=24.859 s
+Rank 4: host=atlantica03, Tempo de distribuição=3.112 s, Tempo de cálculo=36.461 s
+Rank 5: host=atlantica03, Tempo de distribuição=3.618 s, Tempo de cálculo=36.718 s
+Rank 6: host=atlantica03, Tempo de distribuição=4.152 s, Tempo de cálculo=35.972 s
+Rank 7: host=atlantica03, Tempo de distribuição=4.820 s, Tempo de cálculo=37.546 s
+Rank 8: host=atlantica03, Tempo de distribuição=5.865 s, Tempo de cálculo=56.271 s
+Rank 9: host=atlantica03, Tempo de distribuição=6.620 s, Tempo de cálculo=38.021 s
+Rank 10: host=atlantica03, Tempo de distribuição=7.481 s, Tempo de cálculo=69.059 s
+Rank 11: host=atlantica03, Tempo de distribuição=8.211 s, Tempo de cálculo=61.993 s
+Rank 12: host=atlantica03, Tempo de distribuição=9.195 s, Tempo de cálculo=38.121 s
+Rank 13: host=atlantica03, Tempo de distribuição=10.008 s, Tempo de cálculo=64.068 s
+Rank 14: host=atlantica03, Tempo de distribuição=10.640 s, Tempo de cálculo=67.989 s
+Rank 15: host=atlantica03, Tempo de distribuição=11.708 s, Tempo de cálculo=37.973 s
+Rank 16: host=atlantica03, Tempo de distribuição=12.719 s, Tempo de cálculo=36.880 s
+Rank 17: host=atlantica03, Tempo de distribuição=13.611 s, Tempo de cálculo=67.593 s
+Rank 18: host=atlantica03, Tempo de distribuição=14.981 s, Tempo de cálculo=68.459 s
+Rank 19: host=atlantica03, Tempo de distribuição=15.783 s, Tempo de cálculo=65.228 s
+Rank 20: host=atlantica03, Tempo de distribuição=16.558 s, Tempo de cálculo=34.949 s
+Rank 21: host=atlantica03, Tempo de distribuição=17.784 s, Tempo de cálculo=69.924 s
+Rank 22: host=atlantica03, Tempo de distribuição=18.889 s, Tempo de cálculo=68.740 s
+Rank 23: host=atlantica03, Tempo de distribuição=20.340 s, Tempo de cálculo=36.910 s
+Rank 24: host=atlantica03, Tempo de distribuição=21.339 s, Tempo de cálculo=66.693 s
+Rank 25: host=atlantica03, Tempo de distribuição=24.136 s, Tempo de cálculo=50.342 s
+Rank 26: host=atlantica03, Tempo de distribuição=26.094 s, Tempo de cálculo=60.384 s
+Rank 27: host=atlantica03, Tempo de distribuição=27.780 s, Tempo de cálculo=53.366 s
+Rank 28: host=atlantica03, Tempo de distribuição=30.911 s, Tempo de cálculo=56.106 s
+Rank 29: host=atlantica03, Tempo de distribuição=33.363 s, Tempo de cálculo=57.464 s
+Rank 30: host=atlantica03, Tempo de distribuição=34.980 s, Tempo de cálculo=55.431 s
+Rank 31: host=atlantica03, Tempo de distribuição=37.353 s, Tempo de cálculo=53.567 s
+Tempo de geração:       1.585 s
+Tempo de distribuição:  35.789 s
+Tempo de cálculo:       42.670 s
+Tempo de coleta:        10.870 s
+Tempo total:            90.937 s
+Tempo de cálculo rank 0: 42.670 s
+Tempo de cálculo rank 1: 33.834 s
+Tempo de cálculo rank 2: 38.756 s
+Tempo de cálculo rank 3: 24.859 s
+Tempo de cálculo rank 4: 36.461 s
+Tempo de cálculo rank 5: 36.718 s
+Tempo de cálculo rank 6: 35.972 s
+Tempo de cálculo rank 7: 37.546 s
+Tempo de cálculo rank 8: 56.271 s
+Tempo de cálculo rank 9: 38.021 s
+Tempo de cálculo rank 10: 69.059 s
+Tempo de cálculo rank 11: 61.993 s
+Tempo de cálculo rank 12: 38.121 s
+Tempo de cálculo rank 13: 64.068 s
+Tempo de cálculo rank 14: 67.989 s
+Tempo de cálculo rank 15: 37.973 s
+Tempo de cálculo rank 16: 36.880 s
+Tempo de cálculo rank 17: 67.593 s
+Tempo de cálculo rank 18: 68.459 s
+Tempo de cálculo rank 19: 65.228 s
+Tempo de cálculo rank 20: 34.949 s
+Tempo de cálculo rank 21: 69.924 s
+Tempo de cálculo rank 22: 68.740 s
+Tempo de cálculo rank 23: 36.910 s
+Tempo de cálculo rank 24: 66.693 s
+Tempo de cálculo rank 25: 50.342 s
+Tempo de cálculo rank 26: 60.384 s
+Tempo de cálculo rank 27: 53.366 s
+Tempo de cálculo rank 28: 56.106 s
+Tempo de cálculo rank 29: 57.464 s
+Tempo de cálculo rank 30: 55.431 s
+Tempo de cálculo rank 31: 53.567 s
+Rank mais lento no cálculo: 21 (69.924 s)
+Tempo de distribuição rank 0: 35.789 s
+Tempo de distribuição rank 1: 1.919 s
+Tempo de distribuição rank 2: 2.261 s
+Tempo de distribuição rank 3: 2.636 s
+Tempo de distribuição rank 4: 3.112 s
+Tempo de distribuição rank 5: 3.618 s
+Tempo de distribuição rank 6: 4.152 s
+Tempo de distribuição rank 7: 4.820 s
+Tempo de distribuição rank 8: 5.865 s
+Tempo de distribuição rank 9: 6.620 s
+Tempo de distribuição rank 10: 7.481 s
+Tempo de distribuição rank 11: 8.211 s
+Tempo de distribuição rank 12: 9.195 s
+Tempo de distribuição rank 13: 10.008 s
+Tempo de distribuição rank 14: 10.640 s
+Tempo de distribuição rank 15: 11.708 s
+Tempo de distribuição rank 16: 12.719 s
+Tempo de distribuição rank 17: 13.611 s
+Tempo de distribuição rank 18: 14.981 s
+Tempo de distribuição rank 19: 15.783 s
+Tempo de distribuição rank 20: 16.558 s
+Tempo de distribuição rank 21: 17.784 s
+Tempo de distribuição rank 22: 18.889 s
+Tempo de distribuição rank 23: 20.340 s
+Tempo de distribuição rank 24: 21.339 s
+Tempo de distribuição rank 25: 24.136 s
+Tempo de distribuição rank 26: 26.094 s
+Tempo de distribuição rank 27: 27.780 s
+Tempo de distribuição rank 28: 30.911 s
+Tempo de distribuição rank 29: 33.363 s
+Tempo de distribuição rank 30: 34.980 s
+Tempo de distribuição rank 31: 37.353 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 10
+Paralelo: N=5000, processos=32, host=atlantica03
+Rank 1: host=atlantica03, Tempo de distribuição=2.192 s, Tempo de cálculo=49.678 s
+Rank 2: host=atlantica03, Tempo de distribuição=2.521 s, Tempo de cálculo=51.433 s
+Rank 3: host=atlantica03, Tempo de distribuição=2.929 s, Tempo de cálculo=42.117 s
+Rank 4: host=atlantica03, Tempo de distribuição=3.861 s, Tempo de cálculo=36.092 s
+Rank 5: host=atlantica03, Tempo de distribuição=4.466 s, Tempo de cálculo=36.096 s
+Rank 6: host=atlantica03, Tempo de distribuição=4.890 s, Tempo de cálculo=57.240 s
+Rank 7: host=atlantica03, Tempo de distribuição=5.459 s, Tempo de cálculo=42.871 s
+Rank 8: host=atlantica03, Tempo de distribuição=5.773 s, Tempo de cálculo=53.493 s
+Rank 9: host=atlantica03, Tempo de distribuição=6.361 s, Tempo de cálculo=54.354 s
+Rank 10: host=atlantica03, Tempo de distribuição=6.917 s, Tempo de cálculo=58.378 s
+Rank 11: host=atlantica03, Tempo de distribuição=7.758 s, Tempo de cálculo=59.301 s
+Rank 12: host=atlantica03, Tempo de distribuição=8.520 s, Tempo de cálculo=61.237 s
+Rank 13: host=atlantica03, Tempo de distribuição=9.365 s, Tempo de cálculo=44.360 s
+Rank 14: host=atlantica03, Tempo de distribuição=10.169 s, Tempo de cálculo=50.095 s
+Rank 15: host=atlantica03, Tempo de distribuição=10.587 s, Tempo de cálculo=44.069 s
+Rank 16: host=atlantica03, Tempo de distribuição=11.412 s, Tempo de cálculo=42.513 s
+Rank 17: host=atlantica03, Tempo de distribuição=12.428 s, Tempo de cálculo=62.901 s
+Rank 18: host=atlantica03, Tempo de distribuição=13.830 s, Tempo de cálculo=40.799 s
+Rank 19: host=atlantica03, Tempo de distribuição=14.857 s, Tempo de cálculo=41.664 s
+Rank 20: host=atlantica03, Tempo de distribuição=15.671 s, Tempo de cálculo=64.201 s
+Rank 21: host=atlantica03, Tempo de distribuição=16.506 s, Tempo de cálculo=64.165 s
+Rank 22: host=atlantica03, Tempo de distribuição=18.178 s, Tempo de cálculo=43.420 s
+Rank 23: host=atlantica03, Tempo de distribuição=20.000 s, Tempo de cálculo=42.369 s
+Rank 24: host=atlantica03, Tempo de distribuição=21.268 s, Tempo de cálculo=63.535 s
+Rank 25: host=atlantica03, Tempo de distribuição=23.600 s, Tempo de cálculo=55.942 s
+Rank 26: host=atlantica03, Tempo de distribuição=25.232 s, Tempo de cálculo=52.840 s
+Rank 27: host=atlantica03, Tempo de distribuição=27.769 s, Tempo de cálculo=55.516 s
+Rank 28: host=atlantica03, Tempo de distribuição=29.452 s, Tempo de cálculo=56.706 s
+Rank 29: host=atlantica03, Tempo de distribuição=32.256 s, Tempo de cálculo=54.462 s
+Rank 30: host=atlantica03, Tempo de distribuição=34.824 s, Tempo de cálculo=50.974 s
+Rank 31: host=atlantica03, Tempo de distribuição=38.471 s, Tempo de cálculo=48.815 s
+Tempo de geração:       1.864 s
+Tempo de distribuição:  36.631 s
+Tempo de cálculo:       49.360 s
+Tempo de coleta:        0.422 s
+Tempo total:            88.286 s
+Tempo de cálculo rank 0: 49.360 s
+Tempo de cálculo rank 1: 49.678 s
+Tempo de cálculo rank 2: 51.433 s
+Tempo de cálculo rank 3: 42.117 s
+Tempo de cálculo rank 4: 36.092 s
+Tempo de cálculo rank 5: 36.096 s
+Tempo de cálculo rank 6: 57.240 s
+Tempo de cálculo rank 7: 42.871 s
+Tempo de cálculo rank 8: 53.493 s
+Tempo de cálculo rank 9: 54.354 s
+Tempo de cálculo rank 10: 58.378 s
+Tempo de cálculo rank 11: 59.301 s
+Tempo de cálculo rank 12: 61.237 s
+Tempo de cálculo rank 13: 44.360 s
+Tempo de cálculo rank 14: 50.095 s
+Tempo de cálculo rank 15: 44.069 s
+Tempo de cálculo rank 16: 42.513 s
+Tempo de cálculo rank 17: 62.901 s
+Tempo de cálculo rank 18: 40.799 s
+Tempo de cálculo rank 19: 41.664 s
+Tempo de cálculo rank 20: 64.201 s
+Tempo de cálculo rank 21: 64.165 s
+Tempo de cálculo rank 22: 43.420 s
+Tempo de cálculo rank 23: 42.369 s
+Tempo de cálculo rank 24: 63.535 s
+Tempo de cálculo rank 25: 55.942 s
+Tempo de cálculo rank 26: 52.840 s
+Tempo de cálculo rank 27: 55.516 s
+Tempo de cálculo rank 28: 56.706 s
+Tempo de cálculo rank 29: 54.462 s
+Tempo de cálculo rank 30: 50.974 s
+Tempo de cálculo rank 31: 48.815 s
+Rank mais lento no cálculo: 20 (64.201 s)
+Tempo de distribuição rank 0: 36.631 s
+Tempo de distribuição rank 1: 2.192 s
+Tempo de distribuição rank 2: 2.521 s
+Tempo de distribuição rank 3: 2.929 s
+Tempo de distribuição rank 4: 3.861 s
+Tempo de distribuição rank 5: 4.466 s
+Tempo de distribuição rank 6: 4.890 s
+Tempo de distribuição rank 7: 5.459 s
+Tempo de distribuição rank 8: 5.773 s
+Tempo de distribuição rank 9: 6.361 s
+Tempo de distribuição rank 10: 6.917 s
+Tempo de distribuição rank 11: 7.758 s
+Tempo de distribuição rank 12: 8.520 s
+Tempo de distribuição rank 13: 9.365 s
+Tempo de distribuição rank 14: 10.169 s
+Tempo de distribuição rank 15: 10.587 s
+Tempo de distribuição rank 16: 11.412 s
+Tempo de distribuição rank 17: 12.428 s
+Tempo de distribuição rank 18: 13.830 s
+Tempo de distribuição rank 19: 14.857 s
+Tempo de distribuição rank 20: 15.671 s
+Tempo de distribuição rank 21: 16.506 s
+Tempo de distribuição rank 22: 18.178 s
+Tempo de distribuição rank 23: 20.000 s
+Tempo de distribuição rank 24: 21.268 s
+Tempo de distribuição rank 25: 23.600 s
+Tempo de distribuição rank 26: 25.232 s
+Tempo de distribuição rank 27: 27.769 s
+Tempo de distribuição rank 28: 29.452 s
+Tempo de distribuição rank 29: 32.256 s
+Tempo de distribuição rank 30: 34.824 s
+Tempo de distribuição rank 31: 38.471 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+Fim:    Sun Nov 29 18:25:55 -03 2026
